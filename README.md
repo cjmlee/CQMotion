@@ -2,7 +2,7 @@
 
 **End-to-end workflow for contraction analysis from CQ1 image files.**
 Yokogawa CQ1 `.tif` stacks → `.avi` → **MuscleMotion** → values → plots.
-v1.0.5 Beta  ·  Mick Lee  ·  Foo Lab
+v1.0.5 Beta  ·  Mick Lee  
 
 ### New in 1.0.5 Beta
 
