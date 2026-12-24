@@ -77,23 +77,6 @@ run_gui.bat            (or:  python gui.py)
   the condition × sample comparison.
 * **About tab** — how to use the app.
 
-### Icon / branding
-
-The built-in CQMotion mark (vector source `assets\cqmotion_icon.svg` /
-`cqmotion_logo.svg`) is rendered to the raster files the app needs with:
-
-```
-python -m pip install pillow
-python make_logo.py    # -> assets\logo.png  assets\cqmotion.ico  assets\logo_lockup.png
-```
-
-To use your own image instead, save it as `assets\foo_lab.png` (or `.jpg` /
-`.jpeg` / `.bmp` / `.tif` / `.webp`) and run `python make_icon.py`.
-
-`logo.png` shows in the app header + window icon; `cqmotion.ico` is the `.exe`
-icon. Both the GUI and the build work fine without them (text-only header).
-App name / version / author live in `appinfo.py`; the `.exe`'s file-properties
-metadata is in `version_info.txt`.
 
 ### Standalone .exe
 
