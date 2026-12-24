@@ -85,6 +85,8 @@ still needs a local ImageJ + Fiji, pointed at from the Setup tab). Run it from a
 writable folder — `config.json`, `metadata.csv`, the generated macro and
 `output\` are written next to it.
 
+Check install.txt
+
 ## Run it — command line
 
 ```
