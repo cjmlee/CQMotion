@@ -1,0 +1,77 @@
+{
+  "font_family": "Helvetica",
+  "title_fontsize": 11.0,
+  "axis_fontsize": 10.0,
+  "tick_fontsize": 9.0,
+  "stat_fontsize": 8.5,
+  "dpi": 300,
+  "bar_alpha": 0.92,
+  "bar_edgecolor": "#222222",
+  "dot_size": 20.0,
+  "dot_color": "#222222",
+  "dot_alpha": 0.78,
+  "bar_fig_width": 4.1,
+  "bar_fig_height": 5.4,
+  "show_individual_plots": true,
+  "individual_show_title": true,
+  "trace_pre_s": 0.9,
+  "trace_post_s": 1.5,
+  "trace_baseline_align": false,
+  "groups": [
+    {
+      "raw": "WT - -",
+      "line1": "GLIS3 (+/+)",
+      "line1_italic": true,
+      "line2": "Unstimulated",
+      "line2_italic": false,
+      "color": "#90bff9"
+    },
+    {
+      "raw": "WT + +",
+      "line1": "GLIS3 (+/+)",
+      "line1_italic": true,
+      "line2": "+AngII +ET1",
+      "line2_italic": false,
+      "color": "#5757f9"
+    },
+    {
+      "raw": "KO - -",
+      "line1": "GLIS3 (-/-)",
+      "line1_italic": true,
+      "line2": "Unstimulated",
+      "line2_italic": false,
+      "color": "#ffa0a0"
+    },
+    {
+      "raw": "KO + +",
+      "line1": "GLIS3 (-/-)",
+      "line1_italic": true,
+      "line2": "+AngII +ET1",
+      "line2_italic": false,
+      "color": "#f94040"
+    }
+  ],
+  "palette": [
+    "#90bff9",
+    "#5757f9",
+    "#ffa0a0",
+    "#f94040",
+    "#7fc97f",
+    "#beaed4",
+    "#fdc086",
+    "#386cb0",
+    "#66c2a5",
+    "#fc8d62"
+  ],
+  "stat_test": "anova_tukey",
+  "stat_p_format": "p_3sf",
+  "stat_p_threshold": 0.15,
+  "stat_ns_mode": "hide",
+  "stat_pairs": [
+    ["WT - -", "WT + +"],
+    ["KO - -", "KO + +"],
+    ["WT - -", "KO - -"],
+    ["WT + +", "KO + +"]
+  ],
+  "stat_overrides": {}
+}

@@ -1,0 +1,32 @@
+# PyInstaller version resource for CQMotion.exe  (used by build_exe.bat --version-file)
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 5, 0),
+    prodvers=(1, 0, 5, 0),
+    mask=0x3f,
+    flags=0x2,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '040904B0',
+        [
+          StringStruct('CompanyName', 'Foo Lab'),
+          StringStruct('FileDescription', 'CQMotion - organoid contraction analysis'),
+          StringStruct('FileVersion', '1.0.5 Beta'),
+          StringStruct('InternalName', 'CQMotion'),
+          StringStruct('LegalCopyright', '(c) Mick Lee / Foo Lab'),
+          StringStruct('OriginalFilename', 'CQMotion.exe'),
+          StringStruct('ProductName', 'CQMotion'),
+          StringStruct('ProductVersion', '1.0.5 Beta'),
+          StringStruct('Comments', 'Author: Mick Lee')
+        ]
+      )
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)

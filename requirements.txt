@@ -1,0 +1,11 @@
+# Python packages for the pipeline (run:  pip install -r requirements.txt)
+# tkinter is part of the standard library on the python.org / Windows-Store builds.
+numpy
+pandas
+matplotlib
+scipy
+
+# only needed to BUILD the standalone .exe (build_exe.bat):
+# pyinstaller
+# only needed to generate the app icon from assets/foo_lab.png (make_icon.py):
+# pillow

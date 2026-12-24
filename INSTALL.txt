@@ -1,0 +1,59 @@
+CQMotion  1.0.5 Beta
+End-to-end workflow for contraction analysis from CQ1 image files
+Mick Lee / Foo Lab
+
+================================================================
+WHAT YOU NEED  (install separately, once - not bundled)
+================================================================
+0. A machine with ~16 GB RAM (the MuscleMotion step is memory-hungry).
+   With less, run Analyze with the SNR mask off (--snr 0 / untick it).
+
+1. Python 3.9 or newer
+   Windows: python.org installer or the Microsoft Store. Tick "Add to PATH".
+
+2. Python packages - open a terminal IN THIS FOLDER and run:
+       python -m pip install -r requirements.txt
+   (installs numpy, pandas, matplotlib; tkinter ships with Python)
+
+3. ImageJ            https://imagej.net/ij/downloads   (just unzip)
+   Put the published MuscleMotion macro  "MUSCLEMOTION v1.0.ijm"  in
+   ImageJ\plugins\      (https://github.com/l-sala/MUSCLEMOTION)
+
+4. Fiji              https://fiji.sc/                  (just unzip;
+   it bundles its own Java)  -> you will point CQMotion at
+   ...\Fiji.app\ImageJ-win64.exe
+
+================================================================
+RUN
+================================================================
+Double-click   run_gui.bat        (or:  python gui.py )
+
+On the SETUP tab, set the four folders:
+   - the folder of  W####F####T####Z###C#.tif  files
+   - your ImageJ folder
+   - Fiji's  ImageJ-win64.exe
+   - an output folder
+A green check = the path is valid.  Click  "Save settings"  (writes config.json).
+
+Workflow:  Treatments (optional)  ->  Run: Convert / Analyze / Aggregate / Plot
+           ->  QC (optional)  ->  Compare plates (optional, for >1 plate).
+The  About  tab has the full step-by-step.
+
+Results land in   <output folder>\aggregated\   (CSV tables + plots\).
+
+================================================================
+OPTIONAL - build a single-file CQMotion.exe
+================================================================
+No Python needed to RUN the .exe, but the machine still needs ImageJ + Fiji.
+   python -m pip install pyinstaller pillow
+   build_exe.bat            ->   dist\CQMotion.exe
+
+================================================================
+COMMAND LINE  (same engine, no GUI)
+================================================================
+   python pipeline.py info
+   python pipeline.py all
+   python pipeline.py qc
+   python pipeline.py combine --input "run1_folder|Label1" \
+                              --input "run2_folder|Label2"  --out combined_folder
+Full reference:  README.md

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 360"
+     font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2430"/>
+      <stop offset="1" stop-color="#0f1319"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F2764B"/>
+      <stop offset="1" stop-color="#E2523B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- icon -->
+  <g transform="translate(12,20)">
+    <rect x="4" y="4" width="312" height="312" rx="70" fill="url(#bg)"/>
+    <line x1="46" y1="208" x2="278" y2="208" stroke="#2b3746" stroke-width="4" stroke-linecap="round"/>
+    <path d="M46 208 H112
+             C 131 208 132 95 150 95
+             H166
+             C 190 95 203 208 278 208"
+          fill="none" stroke="url(#wave)" stroke-width="22"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="158" cy="95" r="19" fill="#F2764B" fill-opacity="0.22"/>
+    <circle cx="158" cy="95" r="8.5" fill="#FFE6DC"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="372" y="212" font-size="150" font-weight="700" letter-spacing="-2">
+    <tspan fill="#E2523B">CQ</tspan><tspan fill="#1b2430" font-weight="600">Motion</tspan>
+  </text>
+  <text x="376" y="270" font-size="30" fill="#6b7681" letter-spacing="5">
+    CONTRACTION ANALYSIS &#183; CQ1
+  </text>
+</svg>

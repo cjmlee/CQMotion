@@ -1,0 +1,10 @@
+﻿# machine-specific / generated
+config.json
+metadata.csv
+metadata_actual.csv
+musclemotion_auto.ijm
+__pycache__/
+*.pyc
+output/
+testrun/
+*.zip
