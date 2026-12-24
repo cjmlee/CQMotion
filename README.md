@@ -1,4 +1,6 @@
-# CQMotion
+<h1 align="center">
+  <img src="assets/logo_lockup.png" alt="CQMotion" width="480">
+</h1>
 
 **End-to-end workflow for contraction analysis from CQ1 image files.**
 Yokogawa CQ1 `.tif` stacks → `.avi` → **MuscleMotion** → values → plots.
